@@ -1,0 +1,11 @@
+{
+  "type": "module",
+  "scripts": {
+    "start": "tsx guide.ts"
+  },
+  "dependencies": {
+    "@nugen-in/sdk": "^2026.12.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  }
+}
