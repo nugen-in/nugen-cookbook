@@ -1,0 +1,7 @@
+{
+  "name": "healthcare-expert",
+  "docs": "docs",
+  "benchmark_samples": 20,
+  "test_question": "How long before an appointment must a patient cancel it?",
+  "model_id": ""
+}

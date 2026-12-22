@@ -1,0 +1,7 @@
+{
+  "name": "finance-expert",
+  "docs": "docs",
+  "benchmark_samples": 20,
+  "test_question": "Who must approve an expense claim of 25,000 rupees?",
+  "model_id": ""
+}
