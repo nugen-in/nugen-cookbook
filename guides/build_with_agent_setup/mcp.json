@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "mcp-exec": {
+      "url": "https://mcp.nugen.in/mcp",
+      "headers": { "Authorization": "Bearer ${env:NUGEN_API_KEY}" }
+    },
+    "mcp-docs": { "url": "https://docs.nugen.in/mcp" }
+  }
+}
