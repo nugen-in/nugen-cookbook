@@ -1,0 +1,7 @@
+{
+  "name": "legal-expert",
+  "docs": "docs",
+  "benchmark_samples": 20,
+  "test_question": "What notice period is required to terminate the agreement without giving a reason?",
+  "model_id": ""
+}
